@@ -2,6 +2,7 @@
 
 // You are given an integer array C of size A. Now you need to find a subarray (contiguous elements) so that the sum of contiguous elements is maximum.
 // But the sum must not exceed B.
+//Solution By: Namitha
 public class MaxSubArray
 {
     public int FindMaxSubArray(int A, int B, List<int> C)

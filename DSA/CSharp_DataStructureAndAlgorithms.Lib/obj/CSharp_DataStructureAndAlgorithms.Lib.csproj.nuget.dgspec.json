@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/chanam/Nams/Z_Repository/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj": {}
+    "/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj": {}
   },
   "projects": {
-    "/Users/chanam/Nams/Z_Repository/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj": {
+    "/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/chanam/Nams/Z_Repository/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj",
+        "projectUniqueName": "/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj",
         "projectName": "CSharp_DataStructureAndAlgorithms.Lib",
-        "projectPath": "/Users/chanam/Nams/Z_Repository/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj",
+        "projectPath": "/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/CSharp_DataStructureAndAlgorithms.Lib.csproj",
         "packagesPath": "/Users/chanam/.nuget/packages/",
-        "outputPath": "/Users/chanam/Nams/Z_Repository/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/",
+        "outputPath": "/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/chanam/.nuget/NuGet/NuGet.Config"
