@@ -1,0 +1,15 @@
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/bin/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.deps.json
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/bin/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.dll
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/bin/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.pdb
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.AssemblyInfoInputs.cache
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.AssemblyInfo.cs
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.csproj.CoreCompileInputs.cache
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.sourcelink.json
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.dll
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/refint/CSharp_DataStructureAndAlgorithms.Lib.dll
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.pdb
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/ref/CSharp_DataStructureAndAlgorithms.Lib.dll
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/bin/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/bin/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.runtimeconfig.json
+/Users/chanam/Nams/Z_Repository/csharp-dsa-algosharp11/DSA/CSharp_DataStructureAndAlgorithms.Lib/obj/Debug/net10.0/CSharp_DataStructureAndAlgorithms.Lib.genruntimeconfig.cache

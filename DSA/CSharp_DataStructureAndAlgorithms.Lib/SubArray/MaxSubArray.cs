@@ -8,25 +8,25 @@ public class MaxSubArray
     public int FindMaxSubArray(int A, int B, List<int> C)
     {
         int maxSum = 0;// int.MinValue;
-        var f = prifixSUm(C);
+        var f = prifixSum(C);
         List<int> res = new List<int>();
         
         for(int s =0; s<A;++s)
         {
             for(int e =s; e<A;++e)
             {
-				int subArraySUm =0;
+				int subArraySum =0;
                 
-				if(s==0) subArraySUm = f[e];
-				else subArraySUm = f[e]-f[s-1];
+				if(s==0) subArraySum = f[e];
+				else subArraySum = f[e]-f[s-1];
 
-                if( subArraySUm > maxSum && subArraySUm <= B)
-                      maxSum = subArraySUm;
+                if( subArraySum > maxSum && subArraySum <= B)
+                      maxSum = subArraySum;
             }
         }
         return maxSum;
     }
-    public List<int> prifixSUm (List<int> x)
+    public List<int> prifixSum (List<int> x)
 	{
 		List<int> d = new List<int>();
 		d.Add(x[0]);
